@@ -1,0 +1,25 @@
+# Supabase (creá un proyecto gratis en supabase.com en 2 minutos)
+SUPABASE_URL=https://tu-proyecto.supabase.co
+SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6...
+SUPABASE_JWT_SECRET=tu-super-secreto-de-36-caracteres
+
+# Grok-3 API (gratis 2025) → https://x.ai/api
+GROK_API_KEY=grk_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+# Connection string PostgreSQL (Supabase te la da automática)
+DATABASE_URL=postgres://postgres.tuproyecto:[TU_PASSWORD]@db.tuproyecto.supabase.co:5432/postgres
+
+# Supabase
+SUPABASE_URL=https://cqivjxxjggnqtkpbfzre.supabase.co
+SUPABASE_ANON_KEY=sdafasdfsdafsaf.dfasdfsadfsadfasf.asdfasdfasdfasddfas
+SUPABASE_JWT_SECRET=sdfsafsafsaf
+
+# PostgreSQL Connection String (para .NET)
+DATABASE_URL=postgres://postgres.cqivjxxjggnqtkpbfzre:[YOUR-DB-PASSWORD]@aws-0-eu-central-1.pooler.supabase.com:6543/postgres
+
+# Password de la base de datos (la vas a usar en DATABASE_URL)
+YOUR-DB-PASSWORD = lkdjflskadfjds
+
+# Grok-3 API Key (tier gratuito 2025)
+# Entrá a https://x.ai/api → Create API key → pegala acá
+GROK_API_KEY=xai-sdfsafasdfsadfsdafasdf
